@@ -10,4 +10,4 @@ Changes position on map geography based on the distance vector between the helic
 
 ## Update Position
 
-Updates object position on map geography.
+Updates object position and rotation on map geography after _follow()_ is executed.
