@@ -12,6 +12,6 @@ Changes the state of the auxiliary variables declared in _Initialization_ depend
 
 Attributes a new position to the player object based on the auxiliary variables modified in _Handle Event._ Accounts for changes in direction and angle of movement, as well as the speed multiplier that depends on the map geography.
 
-## Update
+## Update Position
 
 Updates sprite's position and rotation after _move()_ is executed.
