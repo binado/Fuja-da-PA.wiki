@@ -14,4 +14,4 @@ Attributes a new position to the player object based on the auxiliary variables 
 
 ## Update
 
-Updates sprite's position and rotation after move() is executed.
+Updates sprite's position and rotation after _move()_ is executed.
