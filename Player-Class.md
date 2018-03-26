@@ -1,5 +1,3 @@
-# Player Class
-
 The Player Class concentrates all the methods that act directly on a player object. These methods were divided in the following categories:
 
 ***
