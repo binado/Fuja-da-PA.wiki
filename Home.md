@@ -1,4 +1,4 @@
-# Welcome to the Fuja-da-PA wiki!
+# Welcome to the Fuja da PA wiki!
 
 Fuja da PA is a top-down racing game developed in Python using the pygame package. The game puts the player in control of a car escaping the police inside a military base. Throughout the gameplay, the player is given missions to complete as a means of increasing their highscore.
 
